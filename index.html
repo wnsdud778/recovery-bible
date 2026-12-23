@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>회복역 성경</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#6b1428">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="회복역 성경">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="app.css">
+</head><body class="locked">
+<section id="gate" hidden><div class="in"><h1>초대받은 분만 볼 수 있습니다</h1><p id="gmsg" role="status">받으신 초대 링크로 다시 열거나, 초대 번호를 넣어 주세요.</p><form id="gform"><label for="gcode">초대 번호</label><input id="gcode" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="abcd-efgh-jkmn-pqrs"><button class="act">열기</button></form></div></section>
+<header><div class="in"><button id="back" aria-label="뒤로"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="where"></button><button id="listen" aria-label="듣기" hidden><svg viewBox="0 0 24 24"><path d="M4 9.500v5h4l5 4v-13l-5 4zM16.500 9a4.500 4.500 0 010 6M19 6.500a8 8 0 010 11"/></svg></button></div></header>
+<main>
+<section id="v-home"><div id="cover"><div class="in"><h1>회복역 성경</h1><p id="prog">창세기부터 요한계시록까지 66권</p><button id="go" class="act"></button><button id="toinst" class="ghost" hidden>핸드폰에 설치하기</button></div></div><div class="in" id="books"></div><p id="save" class="in dim" role="status"></p></section>
+<section id="v-chap" class="in" hidden><p class="dim">장을 고르세요. 끝까지 읽은 장에는 점이 찍힙니다.</p><div class="chs" id="chs"></div></section>
+<section id="v-read" class="in" hidden><article id="read"></article><div id="turn"><button id="pv"></button><button id="nx" class="act"></button></div></section>
+<section id="v-find" class="in" hidden><form id="sform"><input id="q" type="search" placeholder="낱말 또는 요 3:16" aria-label="찾을 말" autocomplete="off" enterkeyhint="search"><button class="act">찾기</button></form><div class="seg" id="scope" role="group" aria-label="찾을 범위"></div><p id="smsg" class="dim" role="status">낱말을 여러 개 넣으면 모두 들어 있는 절을 찾습니다. “요 3:16”처럼 넣으면 그 절로 갑니다.</p><div id="sres"></div><button id="more" class="wide" hidden>더 보기</button></section>
+<section id="v-mine" class="in" hidden><div class="seg" id="mtab" role="group" aria-label="볼 표시"></div><div id="mlist"></div><p class="dim">표시와 메모는 이 핸드폰에만 저장됩니다. 앱을 지우면 함께 지워집니다.</p></section>
+<section id="v-set" class="in" hidden>
+<p id="sample">글자가 이 크기로 보입니다. 읽기 편한 크기로 맞추세요.</p>
+<div class="row"><span>글자 크기</span><div class="seg"><button id="fm" aria-label="글자 작게">가 －</button><button id="fp" aria-label="글자 크게">가 ＋</button></div></div>
+<div id="opts"></div><button id="toinst2" class="wide" hidden>핸드폰에 설치하는 방법</button></section>
+<section id="v-install" class="in" hidden>
+<div id="ikakao" hidden><p>지금은 카카오톡 같은 앱 안에서 열려 있어 설치할 수 없습니다. 버튼을 누르거나, 주소를 복사해서 아이폰은 Safari, 갤럭시는 Chrome이나 삼성 인터넷에 붙여 넣어 주세요.</p><button class="act" id="iopen" hidden>브라우저로 바로 열기</button> <button id="icopy" class="act">초대 주소 복사</button></div>
+<div id="iios" hidden><ol><li>Safari의 <b>공유</b> 버튼(네모에서 화살표가 위로 나온 모양)을 누릅니다. 안 보이면 <b>⋯</b>를 먼저 누릅니다.</li><li>목록에서 <b>홈 화면에 추가</b>를 누릅니다.</li><li><b>추가</b>를 누르면 홈 화면에 아이콘이 생깁니다.</li><li>새 아이콘으로 한 번 열어, 첫 화면 아래에 저장이 끝났다는 말이 나올 때까지 기다립니다.</li></ol><p>초대 번호를 물으면 <b id="icode"></b>를 넣으세요. 형광펜과 메모는 아이콘으로 연 앱에서 시작하시는 것이 좋습니다.</p></div>
+<div id="iand" hidden><button id="iadd" class="act" hidden>앱 설치하기</button><ol id="iman"><li>브라우저 <b>메뉴</b>(⋮ 또는 ≡)를 누릅니다.</li><li><b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 누릅니다.</li></ol></div>
+<p id="ipc" hidden>핸드폰에서 초대 링크를 열면 앱으로 설치할 수 있습니다.</p></section>
+</main>
+<div id="player" hidden><div class="in"><span id="pnow"></span><button id="pslow"></button><button id="ppause">잠시 멈춤</button><button id="pstop">끝내기</button></div></div>
+<div id="sheet" role="dialog" aria-label="고른 절" hidden><div class="in"><div class="top"><b id="sref"></b><button id="sx" aria-label="닫기">닫기</button></div>
+<div class="hl" role="group" aria-label="형광펜"><button data-hl="y" aria-label="노랑 형광펜"></button><button data-hl="g" aria-label="초록 형광펜"></button><button data-hl="b" aria-label="파랑 형광펜"></button><button data-hl="p" aria-label="분홍 형광펜"></button><button data-hl="">지우기</button></div>
+<div class="acts"><button id="abm">책갈피</button><button id="ame">메모</button><button id="acp">복사</button><button id="ash">공유</button></div>
+<div id="mbox" hidden><textarea id="memo" rows="3" aria-label="메모" placeholder="이 절에 메모를 적으세요"></textarea><button id="msave" class="act">메모 저장</button></div></div></div>
+<nav aria-label="메뉴"><div class="in">
+<button data-go="read"><svg viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.500 3.500 5v13c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500v13"/></svg>읽기</button>
+<button data-go="home"><svg viewBox="0 0 24 24"><path d="M5 5h5v5H5zM14 5h5v5h-5zM5 14h5v5H5zM14 14h5v5h-5z"/></svg>목록</button>
+<button data-go="find"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M15.500 15.500L20 20"/></svg>찾기</button>
+<button data-go="mine"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg>내 표시</button>
+<button data-go="set"><svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>설정</button></div></nav>
+<div id="toast" role="status" hidden></div>
+<script src="lock.js"></script><script src="app.js"></script></body></html>
